@@ -1,0 +1,17 @@
+# PE Analyzer - Required Python Packages
+
+# Core dependencies
+pefile>=2023.2.7          # PE file parsing library
+PyQt5>=5.15.9             # GUI framework
+PyQt5-Qt5>=5.15.2
+PyQt5-sip>=12.12.0
+
+# Data handling
+dataclasses>=0.6          # Fovenv\Scripts\activater Python < 3.7 (built-in for 3.7+)
+
+# Utilities
+python-dateutil>=2.8.2    # Date formatting
+
+# Optional (for advanced features)
+# capstone>=5.0.1         # Disassembler (uncomment if needed)
+# yara-python>=4.3.1      # Signature scanning (uncomment if needed)

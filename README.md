@@ -25,7 +25,7 @@
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/PE_Analyzer.git
+git clone https://github.com/LamNDQ/pe_analyzer
 cd pe_analyzer
 
 # Tạo virtual environment
@@ -60,29 +60,11 @@ PE_Analyzer/
 └── output/           # Export files
 ```
 
-## 🧪 Testing
-
-```bash
-# Chạy unit tests
-python -m pytest tests/
-
-# Hoặc
-python scripts/run_tests.py
-```
-
 ## 📚 Tài liệu
 
 - [Báo cáo đồ án](docs/report.pdf)
 - [Hướng dẫn sử dụng](docs/user_guide.pdf)
 - [API Documentation](docs/developer_guide.md)
-
-## 🤝 Đóng góp
-
-Mọi đóng góp đều được chào đón! Vui lòng tạo Pull Request.
-
-## 📄 License
-
-MIT License - xem file [LICENSE](LICENSE)
 
 ## 👨‍💻 Tác giả
 
